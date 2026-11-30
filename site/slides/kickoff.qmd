@@ -19,7 +19,7 @@ print(f"2 + 2 = {2 + 2}")
 
 ## One result, several views {.smaller}
 
-Tabsets keep a slide compact: the audience picks the view.
+Choose a tab to see a command, plot or table.
 
 ::: {.panel-tabset}
 
@@ -65,7 +65,7 @@ pd.DataFrame({
 
 ## Interactive: the selection trap {.smaller}
 
-Two traits, **independent** in the whole pool. Select the top candidates by a weighted score and watch what happens.
+The two traits are independent in the full pool. Select the top candidates to see how that changes.
 
 ```{python}
 #| echo: false
@@ -180,4 +180,4 @@ print(f"<script>window.POOL = {json.dumps(pool)};</script>")
 
 ::::
 
-Among the selected, the traits look **negatively** related, though they are independent: the selection itself creates it (Berkson's paradox).
+Among selected candidates, the traits appear negatively related. Selection causes this pattern (Berkson's paradox).

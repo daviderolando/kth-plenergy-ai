@@ -1,0 +1,54 @@
+---
+pagetitle: "ProptechOS in Plenergy.AI"
+engine: markdown
+format:
+  revealjs:
+    theme: [default, kth.scss]
+    width: 960
+    height: 540
+    margin: 0
+    center: false
+    transition: none
+    slide-number: true
+    show-slide-number: all
+    embed-resources: true
+    logo: ../../resources/kth_logo.png
+---
+
+## ProptechOS: building data
+
+::: {.lead}
+ProptechOS supplies building data for the Swedish pilot.
+:::
+
+::: {.flow .ovw}
+::: {.node}
+<b>WP3 · Specify</b>Requirements for building data integration and platform interoperability.
+:::
+<div class="arrow"></div>
+::: {.node .hot}
+<b>WP5 · Connect</b>Help the platform read and use building data.
+:::
+<div class="arrow"></div>
+::: {.node}
+<b>WP6 · Supply</b>Provide building streams and platform support for EDCR validation in Hammarby Sjöstad.
+:::
+:::
+
+::: {.facts}
+::: {.fact}
+<b>12.0 person-months</b>across the project
+:::
+::: {.fact}
+<b>5.5 in WP5</b>data connections
+:::
+::: {.fact}
+<b>2.5 in WP6</b>Swedish pilot support
+:::
+:::
+
+::: {.notes}
+Source: international proposal partner effort table and tasks T3.1, T3.2, T3.3, T5.2 and T6.2; Swedish proposal and project overview GDE-0001.
+The international proposal uses IDUN (Idun Real Estate Solutions). The Swedish proposal identifies the same legal entity as ProptechOS AB.
+The EDCR pilot combines real building and community data with DSO-informed simulated grid constraints. Data-sharing terms and access remain to be agreed.
+:::

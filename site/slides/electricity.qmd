@@ -32,7 +32,7 @@ EIN brings the people and the place for the Swedish pilot.
 
 ::: {.flow .ovw}
 ::: {.node}
-<b>Who they are</b>A Swedish non-profit that runs the ElectriCITY innovation ecosystem in Hammarby Sjöstad.
+<b>Who they are</b>Swedish non-profit (NGO) that runs Living Lab work in the ElectriCITY innovation ecosystem, Hammarby Sjöstad.
 :::
 <div class="arrow"></div>
 ::: {.node .hot}
@@ -40,7 +40,7 @@ EIN brings the people and the place for the Swedish pilot.
 :::
 <div class="arrow"></div>
 ::: {.node}
-<b>What the project gets</b>A real operating environment, and people who will use the tools.
+<b>What the project gets</b>A place to test the tools with their users.
 :::
 :::
 
@@ -49,7 +49,7 @@ EIN brings the people and the place for the Swedish pilot.
 <b>24.0 person-months</b>in total, over 36 months
 :::
 ::: {.fact}
-<b>12.0 in WP6</b>the largest effort of any partner there
+<b>12.0 in WP6</b>Swedish pilot work
 :::
 ::: {.fact}
 <b>2 002 182 SEK</b>national funding, 100%
@@ -108,7 +108,7 @@ EIN hosts the pilot for the operator decision-support use case (EDCR), in Hammar
 <b>Simulated grid limits</b><br>Informed by the grid operator (DSO), since the project does not control the real grid.
 :::
 ::: {.step}
-<b>Shadow mode</b><br>The assistant suggests, for example for load peaks or flexibility activation. Operators decide.
+<b>Shadow mode</b><br>The assistant suggests responses to load peaks or ways to use flexible resources. Operators decide.
 :::
 :::
 
@@ -118,7 +118,7 @@ Key sentence: nothing in the pilot controls a physical asset.
 Likely question: who are the operators? Open. See the last slide.
 :::
 
-## EIN in WP3: the user side of the requirements
+## EIN in WP3: user requirements
 
 ::: {.cols}
 ::: {.col .ecp}
@@ -138,9 +138,9 @@ Input to the KPIs and the impact planning.
 ::: {.col .esla}
 <span class="tag">Effort</span>
 
-7.0 person-months in M01 to M09, the second largest after KTH.
+7.0 person-months in M01 to M09.
 
-Stakeholders for the pilot, proposed by M02.
+Proposed: stakeholders for the pilot named by M02.
 :::
 :::
 
@@ -150,6 +150,10 @@ EIN's input is what keeps the requirements about real use, not about what is tec
 :::
 
 ## EIN in WP6: running the pilot
+
+::: {.lead}
+Proposed by KTH, based on EIN's role in T6.2.
+:::
 
 ::: {.cols}
 ::: {.col .edcr}
@@ -187,12 +191,12 @@ The pilot period is short, about four months between the beta at M30 and the ana
 ## Beyond the pilot
 
 ::: {.lead}
-EIN also opens doors in Sweden.
+EIN connects the project with Swedish energy communities.
 :::
 
 - **Access.** Direct contact with Swedish energy communities and with DSO innovation programmes.
-- **Community playbook.** EIN organises a workshop for Swedish energy communities and DSOs.
-- **After the project.** EIN drives market validation in Sweden, as part of the exploitation plan.
+- **Workshop.** EIN organises a workshop for Swedish energy communities and DSOs.
+- **After the project.** EIN leads market validation in Sweden.
 
 ::: {.notes}
 From the impact and dissemination sections of the proposal. The workshop is one of the national dissemination events, one per pilot country.
@@ -200,6 +204,10 @@ No dates are given in the proposal for the workshop.
 :::
 
 ## What we need next
+
+::: {.lead}
+Proposed, to agree with EIN.
+:::
 
 | What | Who | By |
 |:-----------------------|:----------------|:-----|

@@ -1,0 +1,164 @@
+---
+pagetitle: "The Plenergy.AI pilots"
+engine: markdown
+format:
+  revealjs:
+    theme: [default, kth.scss]
+    width: 960
+    height: 540
+    margin: 0
+    center: false
+    transition: none
+    slide-number: true
+    show-slide-number: all
+    hash: true
+    controls: true
+    embed-resources: true
+    logo: ../../resources/kth_logo.png
+---
+
+## Four pilots, three things to test
+
+::: {.lead}
+Four countries test the tools on different energy tasks.
+:::
+
+::: {.cols .four}
+::: {.col .ecp}
+<span class="tag">Italy · planning</span>
+
+Help energy communities plan solar panels, storage and other investments using real planning cases.
+:::
+::: {.col .ecp}
+<span class="tag">Austria · planning + services</span>
+
+Simulate community plans and test how to build energy services with the tool.
+:::
+::: {.col .edcr}
+<span class="tag">Sweden · operator support</span>
+
+Use building data to test explanations and recommendations beside human operators.
+:::
+::: {.col .esla .open}
+<span class="tag">France · planned</span>
+
+Named for operator support and energy services; the practical setup is not yet described.
+:::
+:::
+
+::: {.notes}
+Source: international full proposal, resources/full_proposal_international.pdf, pp. 5–6 (three use cases and countries), pp. 26–27 (WP6 validation tasks).
+ECP = Energy Community Planning; EDCR = Explainable Digital Control Room; ESLA = Energy Service Lifecycle Automation. The proposal gives more operational detail for Sweden, Italy and Austria than for France. The French site, data and participants are not specified in the cited WP6 task descriptions.
+:::
+
+## Italy: planning an energy community
+
+::: {.lead}
+Test whether people can plan a community energy project more easily.
+:::
+
+::: {.cols}
+::: {.col .ecp}
+<span class="tag">Where and with whom</span>
+
+UNICA and FlossLab work with energy communities in Sardinia.
+:::
+::: {.col .ecp}
+<span class="tag">What people do</span>
+
+Use the planning tool to explore community size, solar panels, storage and costs against available data and local rules.
+:::
+::: {.col .ecp}
+<span class="tag">How it is checked</span>
+
+Try past planning cases and plans for emerging communities; compare the tool's suggestions with expert work and ask users if it helps.
+:::
+:::
+
+::: {.notes}
+Source: international proposal, pp. 5–6 (ECP scope and live Italian pilot), p. 15 (Sardinian communities with UNICA and FlossLab), pp. 26–27 (T6.1: retrospective and prospective planning, expert comparison, usability and regulatory adaptability). Recommendations are compared in shadow mode rather than enacted automatically.
+:::
+
+## Austria: plans and energy services
+
+::: {.lead}
+Test two tools: one for community planning, one for developing energy services.
+:::
+
+::: {.cols}
+::: {.col .ecp}
+<span class="tag">Community planning</span>
+
+With AIT's network of Austrian energy communities, try planning scenarios in detailed simulations rather than a live Italian-style pilot.
+:::
+::: {.col .esla}
+<span class="tag">Service development</span>
+
+Test whether the tool can prepare data and run checks for services such as demand forecasts or flexibility assessments.
+:::
+::: {.col .edcr}
+<span class="tag">What is compared</span>
+
+Compare planning suggestions with expert work, and automated service-development steps with the usual manual process.
+:::
+:::
+
+::: {.notes}
+Source: international proposal, pp. 5–6 (ECP in high-fidelity Austrian simulations; ESLA in Austria/France), p. 15 (AIT's Austrian energy-community network), pp. 26–27 (T6.1 planning comparisons and T6.3 energy-service development environments in Austria). T6.3 names demand forecasting, flexibility assessment and building performance modelling as examples, not a fixed final service selection.
+:::
+
+## Sweden: support operators, do not control
+
+::: {.lead}
+Test recommendations for local electricity problems without letting the tool operate equipment.
+:::
+
+::: {.cols}
+::: {.col .edcr}
+<span class="tag">Where and with whom</span>
+
+In Hammarby Sjöstad, KTH and ElectriCITY Innovation work with building data supplied through ProptechOS.
+:::
+::: {.col .edcr}
+<span class="tag">What the tool does</span>
+
+Suggest responses to events such as high demand or using flexible resources, and explain why.
+:::
+::: {.col .edcr}
+<span class="tag">How it is checked</span>
+
+Run suggestions beside human operators, using real data and simulated grid limits; ask if the advice is clear and useful.
+:::
+:::
+
+::: {.notes}
+Source: international proposal, pp. 5–6 (EDCR scope, shadow-mode validation), pp. 26–27 (T6.2 Swedish pilot in the ElectriCITY ecosystem: community/building data, simulated grid constraints, operator interaction and usefulness); Swedish proposal, resources/full_proposal_swedish.pdf (ProptechOS building-data role). Shadow mode means no direct control of physical assets. The grid constraints are simulated and informed by a distribution-system operator.
+:::
+
+## France: planned tests, setup still open
+
+::: {.lead}
+France is listed for two tests, but the setup is still open.
+:::
+
+::: {.cols}
+::: {.col .edcr}
+<span class="tag">Operator support</span>
+
+France is listed with Sweden for testing recommendations about electricity-system events.
+:::
+::: {.col .esla}
+<span class="tag">Energy services</span>
+
+France is listed with Austria for testing automated steps in developing energy services.
+:::
+::: {.col .open}
+<span class="tag">Not yet specified</span>
+
+The proposal does not identify a French site, data source, users or test protocol for these activities.
+:::
+:::
+
+::: {.notes}
+Source: international proposal, pp. 5–6 (EDCR in Sweden/France; ESLA in Austria/France), p. 15 (ESLA simulations in Austria and France with IMT and TRIALOG), pp. 26–27 (T6.2 and T6.3 partner lists). Those task descriptions detail the EDCR setting in Sweden and the ESLA setting in Austria, but do not describe an equivalent French setting. Do not present French site, data or participants as decided.
+:::

@@ -1,5 +1,5 @@
 ---
-title: "WP3: Requirements and Architecture Design"
+title: "WP3: Requirements and Architecture"
 author: "Davide Rolando, KTH"
 date: "30 November 2026"
 date-format: "D MMMM YYYY"
@@ -22,26 +22,36 @@ format:
     title-slide-attributes:
       data-background-color: "#000061"
       data-state: title-dark
+    include-in-header:
+      text: |
+        <style>
+        .reveal .slides section h2 { padding-top: 112px; }
+        .reveal .slide-logo { top: 34px !important; }
+        .reveal section.partner-effort table { table-layout: fixed; }
+        .reveal section.partner-effort table th:first-child { width: 33%; }
+        .reveal section.partner-effort table th:nth-child(2) { width: 6%; }
+        .reveal section.partner-effort table th:nth-child(3) { width: 22%; }
+        </style>
 ---
 
 ## WP3 overview
 
 ::: {.lead}
-First operative work package. WP3 elaborates what the assistant should do.
+WP3 sets out what the assistant should do.
 :::
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.flow .ovw}
 ::: {.node}
-<b>Where we have</b>Three use cases, tested in four pilots in Austria, Italy, Sweden and France.
+<b>Pilots</b>Three use cases, tested in four pilots in Austria, Italy, Sweden and France.
 :::
 <div class="arrow"></div>
 ::: {.node .hot}
-<b>What WP3 does</b>Writes down the requirements, the way we measure success, and the architecture.
+<b>WP3</b>Writes down the requirements, the way we measure success, and the architecture.
 :::
 <div class="arrow"></div>
 ::: {.node}
-<b>What other WPs get</b>A shared basis for WP4 (models), WP5 (data and tools) and WP6 (validation).
+<b>To other WPs</b>A shared basis for WP4 (methods), WP5 (platform and toolboxes) and WP6 (validation).
 :::
 :::
 
@@ -59,21 +69,38 @@ First operative work package. WP3 elaborates what the assistant should do.
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-- **Where we start:** three use cases, tested in four pilots in Austria, Italy, Sweden and France.
-- **What WP3 does:** writes down the requirements, the way we measure success, and the architecture.
-- **What others get:** a shared basis for WP4 (models), WP5 (data and tools) and WP6 (validation).
+- **Pilots:** three use cases, tested in four pilots in Austria, Italy, Sweden and France.
+- **WP3:** writes down the requirements, the way we measure success, and the architecture.
+- **To other WPs:** a shared basis for WP4 (methods), WP5 (platform and toolboxes) and WP6 (validation).
 - M01 to M09, 8 partners, 37.6 person-months. KTH leads WP3, AIT leads T3.3.
 :::::
 
 ::: {.notes}
 Keep this short, about two minutes. The next slides go into each part.
-WP3 is the first work package after the project management and use case work presented this afternoon, and it runs only nine months.
+First operative work package. WP3 follows the project management and use case work presented this afternoon, and it runs only nine months.
+:::
+
+## WP3 effort by partner {.smaller .partner-effort}
+
+| Partner | PMs | Tasks | Expertise named in the proposals |
+|:--|--:|:--|:--|
+| KTH (KTH Royal Institute of Technology) | 11.0 | T3.1, T3.2 (leads), T3.3 | Requirements, architecture, KPIs, validation |
+| EIN (ElectriCITY Innovation) | 7.0 | T3.1, T3.2 | User and stakeholder requirements, Swedish pilot |
+| AIT (AIT Austrian Institute of Technology) | 5.6 | T3.1, T3.2, T3.3 (leads) | Agentic orchestration, project coordinator |
+| IMT (IMT Télécom SudParis) | 5.0 | T3.1, T3.3 | Explainable AI, trust-by-design, semantic web |
+| UNICA (University of Cagliari) | 3.0 | T3.1, T3.2, T3.3 | Federated semantics, ontology engineering |
+| IDUN (Idun Real Estate Solutions, now ProptechOS AB) | 3.0 | T3.1, T3.2, T3.3 | Building data integration, platform interoperability |
+| FLOSS (Flosslab s.r.l.) | 2.0 | T3.3 | Software architecture, agent engine |
+| TRI (Trialog) | 1.0 | T3.1, T3.3 | EU AI Act compliance, interoperability standards |
+
+::: {.notes}
+Sources: staff effort table (Table 3f), task partner lists in the WP3 description and partner roles (section 3.2) of the international proposal. EIN and ProptechOS roles in WP3 also come from the Swedish proposal.
 :::
 
 ## WP3 deliverables
 
 ::: {.lead}
-WP4, WP5 and WP6 all build on WP3 deliverables.
+WP3 gives WP4, WP5 and WP6 requirements, measures and architecture.
 :::
 
 ::::: {.content-hidden when-format="pptx"}
@@ -97,7 +124,7 @@ WP4, WP5 and WP6 all build on WP3 deliverables.
 :::
 <div class="link"></div>
 ::: {.to}
-<b>WP5</b> interfaces and security<br><b>WP4</b> guardrails and explanations
+<b>WP5</b> runtime, data layer, toolboxes and trust layer
 :::
 :::
 :::::
@@ -107,13 +134,13 @@ WP4, WP5 and WP6 all build on WP3 deliverables.
 |:--|:--|
 | D3.1 Use case blueprints | WP4 models and methods, WP5 data layer and toolboxes |
 | D3.2 Validation and impact framework | WP6: what gets measured, and how |
-| D3.3 Architecture specification | WP5 interfaces and security, WP4 guardrails and explanations |
+| D3.3 Architecture specification | WP5 runtime, data layer, toolboxes and trust layer |
 :::::
 
 ::: {.notes}
 Key sentence: the versions we agree at M09 are what three other work packages build on.
 Number to remember: nine months.
-Likely question: can we change things after M09? Yes, through a change request (the "How we decide" slide).
+Likely question: can we change things after M09? The proposal calls MS3 (M09) a freeze, with specs and KPIs formally signed off. How later changes are handled is still to agree.
 Timing for the whole session (45 minutes, 16:45 to 17:30): about 25 minutes of slides, 15 minutes of discussion, 5 minutes of buffer. Anything that does not fit goes on a list at 17:30.
 WP4 and WP5 present tomorrow (09:10 and 09:50), and the cross-WP alignment is at 11:25. This slide is the first piece of that discussion.
 :::
@@ -153,7 +180,7 @@ Output: D3.3
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-37.6 person-months from all eight partners, M01 to M09.
+37.6 person-months across eight partners, M01 to M09.
 
 (1) IEC CIM: IEC Common Information Model, the international standard data model for power grid data (IEC 61968 and 61970). (2) PECO: PARMENIDES Energy Community Ontology, a shared vocabulary for community energy systems.
 
@@ -166,7 +193,7 @@ Output: D3.3
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.stat}
-37.6 person-months from all eight partners, M01 to M09.
+37.6 person-months across eight partners, M01 to M09.
 :::
 
 ::: {.fn}
@@ -176,12 +203,12 @@ Output: D3.3
 :::::
 
 ::: {.notes}
-KTH writes the requirements and the KPI framework. AIT writes the architecture, and KTH makes sure it meets the requirements.
+KTH leads T3.1 and T3.2. AIT leads T3.3, with KTH among the task partners. The deliverable table lists KTH as lead of D3.3.
 Effort: KTH 11.0, EIN 7.0, AIT 5.6, IMT 5.0, UNICA 3.0, ProptechOS 3.0, FLOSS 2.0, TRI 1.0 person-months.
 For readers, the two names on this slide:
 IEC CIM is the Common Information Model, an international standard (IEC 61968 and 61970) that defines shared names and structures for power system and grid data, so that systems from different vendors and operators can exchange data without custom translation. IEC stands for International Electrotechnical Commission.
 PECO is the PARMENIDES Energy Community Ontology, developed in the PARMENIDES project. It is a shared vocabulary for community energy systems, covering electrical, thermal, economic and social aspects. The proposal builds on it for the community side, and on IEC CIM for grid data.
-In T3.1 we map each data item of a pilot to a concept in one of the two, and list what is missing. Where a concept is missing, the gap list says what needs an extension.
+In T3.1 the proposal performs the semantic mapping with extensions of IEC CIM and PECO. Expert interviews in the first phase look for gaps.
 :::
 
 ## Timeline and milestones
@@ -250,13 +277,13 @@ In T3.1 we map each data item of a pilot to a concept in one of the two, and lis
 <text x="407.2" y="50" class="gt n" text-anchor="start">WP4 starts</text>
 <line x1="662.5" y1="24" x2="662.5" y2="224" class="gate f"/>
 <circle cx="662.5" cy="24" r="4" class="gd f"/>
-<text x="670.5" y="28" class="gt f" text-anchor="start">Final: D3.1 to D3.3</text>
+<text x="670.5" y="28" class="gt f" text-anchor="start">MS3: D3.1 to D3.3</text>
 </svg>
 ```
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-Milestones: kickoff (M01), WS1 co-creation (M03), drafts shared with WP4 (M05), WP4 starts (M06), final D3.1 to D3.3 (M09). Drafts go to WP4 from M05, so the final versions hold no surprises.
+From the proposal: kickoff (M01), WS1 co-creation (M03), WP4 starts (M06), MS3 with D3.1 to D3.3 (M09). Proposed by KTH: the phases inside each task and drafts shared with WP4 at M05.
 
 | Task | M01 to M03 | M03 to M07 | M07 to M09 |
 |:--|:--|:--|:--|
@@ -267,52 +294,54 @@ Milestones: kickoff (M01), WS1 co-creation (M03), drafts shared with WP4 (M05), 
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.callout}
-Drafts go to WP4 from M05
+From the proposal: kickoff M01, WS1 M03, WP4 start M06, MS3 at M09. Proposed by KTH: phases inside each task, drafts at M05.
 :::
 :::::
 
 ::: {.notes}
 The schedule inside the three phases is a proposal for discussion. The dates that come from the proposal are WS1 at M3, WP4 starting at M06 and the final versions at M09.
-Likely question: when is WS1 exactly, and where? Open, see the asks slide.
+The Swedish proposal gives the project period as 1 November 2026 to 31 October 2029, so M03 (WS1) is January 2027.
+Likely question: where is WS1? Open, see the next-steps slide.
 :::
 
-## T3.1: possible workflow
+## T3.1: steps in the proposal
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.steps}
 ::: {.step}
-<b>Map stakeholders</b><br>For each pilot: community managers, DSO staff, building operators, regulators.
+<b>Co-design workshops</b><br>With pilot partners, DSOs, energy communities and building operators.
 :::
 ::: {.step}
-<b>Co-design workshops</b><br>Personas and user journeys, including non-expert users.
+<b>User journeys</b><br>User journeys and functional requirements, including non-expert users.
 :::
 ::: {.step}
-<b>Inventory the data</b><br>Source, owner, format, access conditions, privacy class.
+<b>Identify the data</b><br>The data streams each use case needs.
 :::
 ::: {.step}
-<b>Scope the semantics</b><br>Map each item to IEC CIM or PECO and list the gaps.
+<b>Map the data</b><br>Semantic mapping with extensions of IEC CIM and PECO.
 :::
 ::: {.step}
-<b>Consolidate</b><br>One requirements register with IDs and priorities.
+<b>Regulatory constraints</b><br>AI auditability, human oversight and data sovereignty as design requirements.
 :::
 ::: {.step}
-<b>Review</b><br>Pilot partners first, then the advisory board (MSAB).
+<b>Review</b><br>T3.2 reviews them with the Multi-stakeholder Advisory Board (MSAB).
 :::
 :::
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-1. **Map stakeholders.** For each pilot: community managers, DSO staff, building operators, regulators.
-2. **Co-design workshops.** Personas and user journeys, including non-expert users.
-3. **Inventory the data.** Source, owner, format, access conditions, privacy class.
-4. **Scope the semantics.** Map each item to IEC CIM or PECO and list the gaps.
-5. **Consolidate.** One requirements register with IDs and priorities.
-6. **Review.** Pilot partners first, then the advisory board (MSAB).
+1. **Co-design workshops.** With pilot partners, DSOs, energy communities and building operators.
+2. **User journeys.** User journeys and functional requirements, including non-expert users.
+3. **Identify the data.** The data streams each use case needs.
+4. **Map the data.** Semantic mapping with extensions of IEC CIM and PECO.
+5. **Regulatory constraints.** AI auditability, human oversight and data sovereignty as design requirements.
+6. **Review.** T3.2 reviews them with the Multi-stakeholder Advisory Board (MSAB).
 :::::
 
 ::: {.notes}
-Key sentence: the data inventory and the semantic gap list are what partners can start on this month.
-The proposal assumes CIM and PECO are expressive enough. Targeted expert interviews in step 4 test that assumption.
+Source: T3.1 and T3.2 descriptions and the Phase 1 methodology in the international proposal.
+The proposal assumes CIM and PECO are expressive enough. Targeted expert interviews in Phase 1 test that assumption (step 4).
+Proposed by KTH, not in the proposal: a data inventory per pilot (source, owner, format, access conditions) and one requirements register with IDs.
 :::
 
 ## Three use cases, three blueprints
@@ -331,7 +360,7 @@ Planning dialogue for non-experts: PV, storage, community scope, viability.
 The blueprint settles:
 
 - which public and community data feed it
-- how national incentives become rules
+- which national rules apply, and how they are encoded
 :::
 ::: {.col .edcr}
 <span class="tag">EDCR, Sweden and France</span>
@@ -360,36 +389,37 @@ The blueprint settles:
 ::::: {.content-visible when-format="pptx"}
 | Use case | Countries | What the blueprint settles |
 |:--|:--|:--|
-| ECP | Austria, Italy | Planning dialogue for non-experts: PV, storage, community scope, viability. Which public and community data feed it, and how national incentives become rules |
+| ECP | Austria, Italy | Planning dialogue for non-experts: PV, storage, community scope, viability. Which public and community data feed it, which national rules apply and how they are encoded |
 | EDCR | Sweden, France | Operator decision support in shadow mode. Which events it covers, which DSO-informed grid constraints apply, what the operator sees and can override |
 | ESLA | Austria, France | Automated lifecycle of an energy service. The reference service to automate, and which steps run without a human |
 :::::
 
 ::: {.notes}
-Each pilot host writes the first draft of its own blueprint from a common template. KTH consolidates.
+Proposed by KTH: each pilot host writes the first draft of its own blueprint from a common template, and KTH consolidates.
 Likely question: what does the French side need to provide? The proposal describes the Swedish EDCR in most detail, so France needs the most clarifying.
 :::
 
 ## T3.2: from targets to baselines
 
 ::: {.lead}
-The KPIs were shown in the overview. D3.2 makes each one measurable.
+Deliverable D3.2 makes each KPI (shown in the overview) measurable.
 :::
 
-| Objective | Target | D3.2 adds |
+| Objective | Target (proposal) | To define in D3.2 (proposed) |
 |:--|:--|:--|
 | O1 Orchestration | 30 to 50% less manual effort | Baseline effort, definition of "without human intervention" |
 | O2 Federation | Under 2 s for 90% of queries | Test queries and the onboarding baseline |
 | O3 Explainability | 85% operator acceptance | Survey instrument, definition of the Trust-Score |
-| O4 Demonstration | Planning under 21 days | Baselines per pilot, shadow-mode protocol |
+| O4 Demonstration | Planning under 21 days | Baselines per pilot, how KPIs are logged in the pilots |
 
 ::: {.notes}
 Key sentence: we keep the proposal's targets and make each one measurable. The full KPI list is in the backup.
 Every KPI needs a formula, a unit, a baseline, a data source, an owner and a tolerance.
-Likely question: who sets the baseline? The pilot host measures it, KTH defines how.
+D3.2 in the proposal: defined KPIs and Trust-Scores, a KPI scorecard and the evaluation methodology for pilot assessment.
+Likely question: who sets the baseline? Not stated in the proposal. Proposal by KTH: the pilot host measures it, KTH defines how.
 :::
 
-## T3.3: the architecture
+## T3.3: architecture
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.blocks}
@@ -427,7 +457,7 @@ Likely question: who sets the baseline? The pilot host measures it, KTH defines 
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-Still open: where connectors run, identity between agents, what may leave a site, the deployment target.
+Still open: where connectors run, identity between agents, what may leave a site, sizing.
 
 | Layer | Contents |
 |:--|:--|
@@ -441,19 +471,19 @@ Still open: where connectors run, identity between agents, what may leave a site
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.callout}
-Still open: where connectors run, identity between agents, what may leave a site, the deployment target.
+Still open: where connectors run, identity between agents, what may leave a site, sizing.
 :::
 :::::
 
 ::: {.notes}
-The building blocks come straight from the proposal. T3.3 turns them into interfaces and decisions, one decision record each.
+The building blocks come from the proposal: T4.1, T4.3, T5.1 to T5.4 and the guardrail architecture in section 1.2.
 Likely question: which LLM? Open. The proposal prefers small language models and federated inference to limit footprint.
 :::
 
-## What WP4 to WP6 get, and when
+## From WP3 to WP4 and WP6
 
 ::: {.lead}
-WP4 and WP5 present tomorrow. Note what you need from WP3 and bring it to the alignment session at 11:25.
+Proposed dates, except M09. Bring your WP3 needs to the cross-WP alignment at 11:25 tomorrow.
 :::
 
 | When | What | For |
@@ -461,71 +491,70 @@ WP4 and WP5 present tomorrow. Note what you need from WP3 and bring it to the al
 | M05 | Draft blueprints and the semantic gap list | WP4 |
 | M05 | Logical architecture and interface list | WP4, WP5 |
 | M07 | Draft KPI scorecard and shadow-mode protocol | WP6 |
-| M09 | D3.1 to D3.3 signed off | Everyone |
+| M09 | D3.1 to D3.3 submitted (MS3) | Everyone |
 
 ::: {.notes}
-All dates are proposals for discussion. WP4 starts at M06 and WP5 at M12, so early drafts let them plan.
+Only M09 comes from the proposal. M05 and M07 are KTH proposals. WP4 starts at M06 and WP5 at M12, so early drafts let them plan.
 This table moves into the cross-WP alignment tomorrow: who needs what from whom, and when.
-Likely question: can WP5 start earlier on the connectors? Yes, from the M05 interface list.
+Likely question: can WP5 start earlier on the connectors? Yes, if we agree the M05 interface list.
 :::
 
-## How we decide
+## How we review
 
 ::: {.lead}
-Project governance comes from WP1 this afternoon. These rules belong to WP3.
+WP1 covers project-wide decisions (General Assembly, technical boards).
 :::
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.flow}
 ::: {.node}
-<b>Draft</b>task partners write
+<b>Co-design</b>T3.1 workflows and requirements with pilot partners
 :::
 <div class="arrow"></div>
 ::: {.node}
-<b>Internal review</b>two partners who did not write it
-:::
-<div class="arrow"></div>
-::: {.node}
-<b>MSAB review</b>D3.1 and D3.2
+<b>MSAB review</b>requirements and workflows, in T3.2
 :::
 <div class="arrow"></div>
 ::: {.node .hot}
-<b>Sign-off</b>pilot hosts, M09
+<b>MS3, M09</b>D3.1 to D3.3 submitted, specs and KPIs signed off
 :::
 :::
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-1. **Draft.** Task partners write.
-2. **Internal review.** Two partners who did not write it.
-3. **MSAB review.** D3.1 and D3.2.
-4. **Sign-off.** Pilot hosts, at M09.
+1. **Co-design.** T3.1 workflows and requirements with pilot partners.
+2. **MSAB review.** Requirements and workflows, in T3.2.
+3. **MS3, M09.** D3.1 to D3.3 submitted, specs and KPIs signed off.
 :::::
 
-- Every requirement gets an ID in one register, kept in the project workspace.
-- After M09, a change needs a request that states its effect on WP4, WP5 and WP6.
-- Disagreements go to the technical board.
+- The proposal plans open peer review of key deliverables by external CETP experts.
+- To agree: who signs off at M09, and how changes are handled after M09.
+- Proposed by KTH: every requirement gets an ID in one register.
 
 ::: {.notes}
-All of this is a proposal. Small clarifications after M09 do not need a request.
-Likely question: who is in the MSAB? The nominations were collected in the 16:00 session. WP3 asks only for the first meeting date.
+Sources: T1.1 (General Assembly, technical boards, MSAB), T3.2 (MSAB review), milestone MS3, open science section 1.3.3 (open peer review).
+Likely question: who is in the MSAB? Nominations were on the agenda at 16:00. Kickoff notes: KTH and IMT propose names.
 :::
 
-## What we need from you
+## Next steps
+
+::: {.lead}
+Proposed actions and dates, to agree in the room.
+:::
 
 | What | Who | By |
 |:-----------------------|:----------------|:-----|
 | A named WP3 contact and hours for M01 to M09 | Every partner | This week |
 | Stakeholders for your pilot | Pilot hosts | M02 |
 | First data inventory: sources, owners, access conditions | Pilot hosts, ProptechOS | M03 |
-| First meeting of the advisory board | AIT, KTH | Before WS1 |
-| Date and place for WS1 | AIT, KTH | 4 weeks |
+| Names for the Multi-stakeholder Advisory Board | KTH, IMT | Before WS1 |
+| Date and place for WS1 (M03, January 2027) | KTH, pilot hosts | 4 weeks |
 
 ::: {.notes}
 Dates are proposals and need agreeing in the room. Write the answers into the shared asks table during the discussion, phrased as action items for the 11:45 wrap-up tomorrow.
-Access conditions in the data inventory follow what the Consortium Agreement session settled.
-Templates KTH sends this week: blueprint, data inventory sheet, KPI definition sheet.
-WS1 is at M03. If M01 is November 2026, that is about January 2027. Confirm the start date with AIT.
+Proposed: KTH sends templates (blueprint, data inventory sheet, KPI definition sheet).
+The MSAB row follows the kickoff notes: KTH and IMT propose names.
+WS1 is at M03. The Swedish proposal starts the project on 1 November 2026, so M03 is January 2027.
 :::
 
 ## Discussion {.dark background-color="#000061"}
@@ -540,35 +569,14 @@ Which versions of IEC CIM and PECO are the baseline?
 When and where is WS1?
 :::
 
-## Backup: effort by partner {.smaller}
-
-| Partner | PMs | Main contribution to WP3 |
-|:--|--:|:--|
-| KTH | 11.0 | Leads WP3, T3.1 and T3.2, KPI framework, Swedish pilot requirements |
-| EIN | 7.0 | Stakeholder requirements from the Hammarby Sjöstad pilot, Living Lab workshops |
-| AIT | 5.6 | Leads T3.3, semantic scoping, ECP and ESLA requirements for Austria |
-| IMT | 5.0 | Explainability and trust requirements, semantic web standards |
-| UNICA | 3.0 | Semantic scoping with IEC CIM and PECO, ECP requirements for Italy |
-| ProptechOS (IDUN) | 3.0 | Building data integration and platform interoperability |
-| FLOSS | 2.0 | Implementation feasibility, runtime and UI requirements |
-| TRI | 1.0 | EU AI Act compliance and audit requirements |
-
 ## Backup: the proposal's KPIs {.smaller}
 
-| Objective | KPI | Verification in the proposal |
-|:--|:--|:--|
-| O1 | 30 to 50% less manual engineering effort | Manual against agentic benchmark in WP6 |
-| O1 | Over 90% task success without human intervention | Logs from stress tests |
-| O1 | 15 to 20% local peak load reduction | Functional tests of orchestration |
-| O2 | Semantic mapping under 500 ms per data point | Benchmark of the Semantic API (T5.2) |
-| O2 | Cross-site queries under 2 s for 90% of requests | Federated SPARQL tests |
-| O2 | At least 50% less data onboarding time | Cross-site reuse in the pilots |
-| O3 | 100% audit trail for high-risk decisions | AI Act self-assessment (T1.2), rule-based checks |
-| O3 | 85% operator acceptance, transparency at least 4 of 5 | Pilot surveys |
-| O3 | Over 80% of operators confirm the AI logic | Pilot surveys |
-| O4 | Assessment time from about 3 months to under 21 days | KPI logging in the pilots |
-| O4 | DSO pre-assessment under 4 hours (baseline 40 man-hours) | KPI logging in the pilots |
-| O4 | Hosting capacity up 10 to 20%, congestion hours down 25 to 40% | Independent verification, TRL assessment |
+| Objective | KPIs | Means of verification | Evidence and timing |
+|:--|:--|:--|:--|
+| O1 Orchestration | 30 to 50% less manual engineering effort; over 90% task success without human intervention; 15 to 20% local peak load reduction | WP5 stress-test logs, manual against agentic; WP6 benchmark, manual against automated runs | Functional tests of orchestration; M30 to M36 |
+| O2 Federation | Semantic mapping under 500 ms per new data point; under 2 s for 90% of cross-site requests; at least 50% less onboarding time | Semantic API benchmark (T5.2); conformance checks to PECO and IEC CIM; federated SPARQL tests | Cross-site reuse in pilots; M22 to M36 |
+| O3 Explainability | 100% audit trail for high-risk decisions; 85% operator acceptance, transparency at least 4 of 5; over 80% of operators confirm the AI logic | AI Act self-assessment (T1.2); rule-based checks on recommendations; WP5 validation of the explanation generator | Pilot surveys, XAI feedback loops; M22 to M36 |
+| O4 Demonstration | Assessment time from about 3 months to under 21 days; DSO pre-assessment under 4 hours (baseline 40 man-hours); hosting capacity up 10 to 20%, congestion hours down 25 to 40% | KPI logging in the pilots; independent verification by partners, stakeholders and community managers | Pilot review minutes, TRL assessment; M36 |
 
 ## Backup: architecture questions to close {.smaller}
 
@@ -581,20 +589,20 @@ When and where is WS1?
 | Data sovereignty | What may leave a site? How is GDPR handled for building and consumption data? |
 | Human oversight | Where do recommendations wait for approval? How are overrides logged and fed back? |
 | Traceability | What the audit logger records, how long, who can read it |
-| Deployment | Cloud-native target, sizing for 10 communities and 100 concurrent agents, edge devices at pilots |
+| Deployment | Cloud-native target, sizing for 10 communities and 100 concurrent agents, edge caching |
 | LLM strategy | Which models, where hosted, how recommendations are grounded in grid data |
 | Licensing | Which components are open (Apache 2.0, Zenodo) and which stay proprietary |
 
 ## Backup: risks for WP3 {.smaller}
 
-| Risk | Mitigation |
-|:--|:--|
-| Semantic incompatibility between pilot sites | Use CIM and SAREF, start mapping early, expert interviews in the first phase |
-| Unstable access to DSO or community data | Data access agreements early, access status in the data inventory, synthetic data as fallback |
-| Explanations too technical for non-experts | Define "understandable" with users in the co-creation workshops |
-| Late or unclear requirements delay WP4 and WP5 | Drafts shared from M05, final versions at M09, traceability matrix |
-| KPIs too vague to measure in WP6 | Baseline, formula and data source for every KPI in D3.2 |
-| Little partner time in M01 to M09 | Short sessions, templates prepared by KTH, workshops grouped |
+| Risk | Mitigation | Source |
+|:--|:--|:--|
+| Semantic incompatibility between pilot sites | Existing standards (CIM, SAREF); WP4 semantic mapping task builds alignment tools early | Proposal, Table 3e |
+| DSOs or communities fail to give stable data access | Early data access agreements, M7 pilot readiness checkpoint, synthetic data generators | Proposal, Table 3e |
+| Explanations too technical for non-experts | Co-creation workshops in T3.1 define "understandable"; UI testing in WP5; Trust-Score tracking in WP6 | Proposal, Table 3e |
+| Late or unclear requirements delay WP4 and WP5 | Drafts shared from M05, final versions at M09 | Added by KTH |
+| KPIs too vague to measure in WP6 | Baseline, formula and data source for every KPI in D3.2 | Added by KTH |
+| Little partner time in M01 to M09 | Short sessions, templates prepared by KTH, workshops grouped | Added by KTH |
 
 ## Backup: what the three deliverables contain {.smaller}
 
@@ -603,60 +611,52 @@ When and where is WS1?
 ::: {.col}
 <h3>D3.1 Blueprints</h3>
 
-Per use case:
+For ECP, EDCR and ESLA:
 
-- stakeholders, personas, journeys
-- workflow, with the human decision points
-- requirements with IDs and priority
-- data and semantic mapping
+- user journeys
+- operational workflows
+- functional requirements
+- data requirements
+- semantic mappings (IEC CIM, PECO)
 - regulatory constraints
-- pilot environment
-- open issues
 :::
 ::: {.col}
 <h3>D3.2 Framework</h3>
 
-- KPI scorecard with baselines
-- evaluation method for TRL 5
-- shadow-mode protocol
-- TRL 3, 4 and 5 criteria
-- data collection templates
-- usability and ethics protocol
+- KPI scorecard: technical performance, explainability, usability, societal impact
+- Trust-Scores
+- evaluation method for pilot assessment
+- consistent TRL 5 evaluation across pilots
 :::
 ::: {.col}
 <h3>D3.3 Architecture</h3>
 
-- logical, deployment and data-flow diagrams
+- architecture diagrams
 - interface definitions
 - security requirements
-- human oversight design
-- traceability matrix from D3.1
-- decision log
+- agent interaction schemas
+- human-in-the-loop interfaces: audit logs, traceability, override
 :::
 :::
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-- **D3.1 Blueprints**, per use case
-    - stakeholders, personas, journeys
-    - workflow, with the human decision points
-    - requirements with IDs and priority
-    - data and semantic mapping
+- **D3.1 Blueprints**, for ECP, EDCR and ESLA
+    - user journeys
+    - operational workflows
+    - functional requirements
+    - data requirements
+    - semantic mappings (IEC CIM, PECO)
     - regulatory constraints
-    - pilot environment
-    - open issues
 - **D3.2 Framework**
-    - KPI scorecard with baselines
-    - evaluation method for TRL 5
-    - shadow-mode protocol
-    - TRL 3, 4 and 5 criteria
-    - data collection templates
-    - usability and ethics protocol
+    - KPI scorecard: technical performance, explainability, usability, societal impact
+    - Trust-Scores
+    - evaluation method for pilot assessment
+    - consistent TRL 5 evaluation across pilots
 - **D3.3 Architecture**
-    - logical, deployment and data-flow diagrams
+    - architecture diagrams
     - interface definitions
     - security requirements
-    - human oversight design
-    - traceability matrix from D3.1
-    - decision log
+    - agent interaction schemas
+    - human-in-the-loop interfaces: audit logs, traceability, override
 :::::

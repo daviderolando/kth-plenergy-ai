@@ -1,0 +1,54 @@
+---
+pagetitle: "KTH in Plenergy.AI"
+engine: markdown
+format:
+  revealjs:
+    theme: [default, kth.scss]
+    width: 960
+    height: 540
+    margin: 0
+    center: false
+    transition: none
+    slide-number: true
+    show-slide-number: all
+    embed-resources: true
+    logo: ../../resources/kth_logo.png
+---
+
+## KTH: requirements and testing
+
+::: {.lead}
+KTH leads requirements and testing, and coordinates the Swedish pilot.
+:::
+
+::: {.flow .ovw}
+::: {.node}
+<b>WP3 · Define</b>Lead the use-case blueprints and the KPI framework; take part in the architecture (T3.3).
+:::
+<div class="arrow"></div>
+::: {.node .hot}
+<b>Swedish pilot · Test</b>Test EDCR with EIN and ProptechOS in Hammarby Sjöstad, without controlling equipment.
+:::
+<div class="arrow"></div>
+::: {.node}
+<b>WP6 · Assess</b>Compare pilot results and test how the tools handle faults and load.
+:::
+:::
+
+::: {.facts}
+::: {.fact}
+<b>28.0 person-months</b>across the six work packages
+:::
+::: {.fact}
+<b>11.0 in WP3</b>blueprints and KPI framework
+:::
+::: {.fact}
+<b>10.0 in WP6</b>pilot and cross-case evaluation
+:::
+:::
+
+::: {.notes}
+Source: international proposal partner effort table and tasks T3.1, T3.2, T6.2 and T6.4; project overview GDE-0001.
+KTH leads WP3 and WP6. AIT leads the WP3 architecture task (T3.3); KTH aligns its output with requirements rather than leading that task.
+The Swedish EDCR pilot uses building and community data with DSO-informed simulated grid constraints. The assistant recommends in shadow mode; it does not control physical assets.
+:::
