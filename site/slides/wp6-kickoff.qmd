@@ -1,5 +1,5 @@
 ---
-title: "WP6: Testing in the Pilots"
+title: "WP6: Use Case Validation and Performance Assessment"
 author: "Davide Rolando, KTH"
 date: "1 December 2026"
 date-format: "D MMMM YYYY"
@@ -32,15 +32,15 @@ WP6 tests Plenergy.AI in the pilots and checks whether it meets TRL 5.
 
 ::: {.flow .ovw}
 ::: {.node}
-<b>Where we start</b>A working platform from WP4 and WP5: alpha at M24, beta at M30.
+<b>Starting point</b>A working platform from WP4 and WP5: first version at M24, "beta" by M30.
 :::
 <div class="arrow"></div>
 ::: {.node .hot}
-<b>What WP6 does</b>Plans and runs the pilots in four countries, and measures them against the KPIs from WP3.
+<b>WP6</b>Plans and runs the pilots in Italy, Austria and Sweden, and measures them against the KPIs from WP3.
 :::
 <div class="arrow"></div>
 ::: {.node}
-<b>What comes out</b>Results for the four project objectives, in reports D6.1 to D6.4.
+<b>Outcomes</b>Results for the four project objectives, in reports D6.1 to D6.4.
 :::
 :::
 
@@ -58,7 +58,7 @@ WP6 tests Plenergy.AI in the pilots and checks whether it meets TRL 5.
 
 ::: {.notes}
 Keep this short, about two minutes. The next slides go into each part.
-WP6 depends on what WP3, WP4 and WP5 deliver. The beta arrives at M30 and the reports are due at M36.
+WP6 depends on what WP3, WP4 and WP5 deliver. The beta version arrives at M30 and the reports are due at M36.
 :::
 
 ## What we measure
@@ -81,16 +81,16 @@ Key sentence: WP6 produces the evidence for all four objectives.
 Likely question: who decides if a target is met? The proposal: independent verification by partners, stakeholders and community managers, and the final impact and objective audit (MS10) at M36 reaches consensus on O1 to O4.
 :::
 
-## What TRL 5 means here
+## TRL 5
 
 ::: {.quad}
 ::: {}
 <b>Relevant environment</b>
-Real data where we have it, simulated grid constraints, lab or simulated settings. Live grid control is TRL 6 and outside the project.
+Real data where we have it, simulated grid constraints, lab or simulated settings. Live grid control is TRL 6 and out of scope for this project.
 :::
 ::: {}
 <b>Shadow mode</b>
-Recommendations run beside human decisions. Nothing controls a physical asset.
+Recommendations run beside human decisions. No AI controls directly a physical asset.
 :::
 ::: {}
 <b>One KPI framework</b>
@@ -107,9 +107,9 @@ Key sentence: validated at TRL 5 means it works in a relevant environment beside
 Likely question: why not TRL 6? The proposal scopes the project to TRL 5 and says live demonstrations are out of scope.
 :::
 
-## Four pilots, four countries
+## Three countries, three use cases
 
-::: {.cols .four}
+::: {.cols}
 ::: {.col .ecp}
 <span class="tag">ECP</span>
 
@@ -133,30 +133,21 @@ High-fidelity simulation and a service development environment.
 
 <h3>Sweden</h3>
 
-KTH, EIN and ProptechOS in Hammarby Sjöstad.
+KTH, EIN and ProptechOS in Hammarby Sjöstad, with support from TRI.
 
 Real data, simulated grid constraints, shadow mode.
-:::
-::: {.col .esla .open}
-<span class="tag">EDCR, ESLA</span>
-
-<h3>France</h3>
-
-TRI and IMT.
-
-Still to specify: environment, data, participants.
 :::
 :::
 
 ::: {.notes}
-The dashed column is the open one. The proposal describes the Swedish EDCR pilot in detail and says little about the French sites, so we need TRI and IMT to fill that in.
+There is no pilot in France. TRI (France) supports the Swedish EDCR pilot.
 Photos can replace the text columns later if we find ones with clear rights.
 :::
 
 ## Timeline
 
 ::: {.lead}
-WP5 delivers the beta at M30.
+WP5 delivers platform at M30.
 :::
 
 ```{=html}
@@ -207,20 +198,20 @@ WP5 delivers the beta at M30.
 <text x="90" y="204" class="ax" text-anchor="end">Month</text>
 <text x="90" y="115.0" class="rl" text-anchor="end">Evaluation</text>
 <rect x="101.0" y="92" width="226.6" height="36" rx="3" class="seg a"/>
-<text x="214.3" y="115.0" class="st a" text-anchor="middle">Plans, baselines, ethics</text>
+<text x="214.3" y="115.0" class="st a" text-anchor="middle">Plans, baselines</text>
 <rect x="329.6" y="92" width="150.4" height="36" rx="3" class="seg a"/>
-<text x="404.8" y="115.0" class="st a" text-anchor="middle">Retrospective trials</text>
+<text x="404.8" y="115.0" class="st a" text-anchor="middle">Trials</text>
 <rect x="482.0" y="92" width="150.4" height="36" rx="3" class="seg b"/>
-<text x="557.1" y="115.0" class="st b" text-anchor="middle">Dry run, beta prep</text>
+<text x="557.1" y="115.0" class="st b" text-anchor="middle">Beta platform prep</text>
 <rect x="634.3" y="92" width="150.4" height="36" rx="3" class="seg p"/>
 <text x="709.5" y="115.0" class="st p" text-anchor="middle">Pilot operation</text>
 <rect x="786.7" y="92" width="112.3" height="36" rx="3" class="seg c"/>
 <text x="842.9" y="115.0" class="st c" text-anchor="middle">Analysis</text>
 <text x="90" y="159.0" class="rl" text-anchor="end">T6.4 tests</text>
 <rect x="482.0" y="136" width="150.4" height="36" rx="3" class="seg b"/>
-<text x="557.1" y="159.0" class="st b" text-anchor="middle">Test harness on alpha</text>
+<text x="557.1" y="159.0" class="st b" text-anchor="middle">Tests</text>
 <rect x="634.3" y="136" width="226.6" height="36" rx="3" class="seg p"/>
-<text x="747.6" y="159.0" class="st p" text-anchor="middle">Stress, fault and scale tests</text>
+<text x="747.6" y="159.0" class="st p" text-anchor="middle">Stress- fault- and scale-tests</text>
 <line x1="195.2" y1="24" x2="195.2" y2="186" class="gate n"/>
 <circle cx="195.2" cy="24" r="4" class="gd n"/>
 <text x="203.2" y="28" class="gt n" text-anchor="start">WS2 interim review</text>
@@ -229,7 +220,7 @@ WP5 delivers the beta at M30.
 <text x="279.4" y="50" class="gt n" text-anchor="start">Core platform draft</text>
 <line x1="423.8" y1="68" x2="423.8" y2="186" class="gate n"/>
 <circle cx="423.8" cy="68" r="4" class="gd n"/>
-<text x="431.8" y="72" class="gt n" text-anchor="start">Alpha demo</text>
+<text x="431.8" y="72" class="gt n" text-anchor="start">First version demo</text>
 <line x1="500.0" y1="24" x2="500.0" y2="186" class="gate n"/>
 <circle cx="500.0" cy="24" r="4" class="gd n"/>
 <text x="508.0" y="28" class="gt n" text-anchor="start">Dry run (MS7)</text>
@@ -245,15 +236,11 @@ WP5 delivers the beta at M30.
 </svg>
 ```
 
-::: {.callout}
-The beta arrives at M30; reports are due at M36. Phases inside WP6 are proposed by KTH; milestones come from the proposal.
-:::
-
 ::: {.notes}
-Key number: about four months of pilot operation between the beta at M30 and the analysis phase from M34.
-The alpha at M24 and the beta at M30 are the dates WP5 presented earlier this morning. If WP5 changed them, update this slide.
-The schedule inside the phases is a proposal. The proposal fixes WS2 at M18, the dry run at M26, the beta at M30, WS3 at M32 and the reports at M36.
-Likely question: can pilots start on the alpha? Yes for the dry run and the test harness. Real pilot operation needs the beta.
+Key number: about four months of pilot operation between the version at M30 and the analysis phase from M34.
+The alpha at M24 and the version at M30 are the dates WP5 presented earlier this morning. If WP5 changed them, update this slide.
+The schedule inside the phases is a proposal. The proposal fixes WS2 at M18, the dry run at M26, the beta version at M30, WS3 at M32 and the reports at M36.
+Likely question: can pilots start on the alpha? Yes for the dry run and the test harness. Real pilot operation needs the beta version.
 :::
 
 ## How each use case is evaluated
@@ -282,16 +269,12 @@ Measures: person-hours, elapsed time, workflow errors, share of steps without a 
 :::
 :::
 
-::: {.callout}
-T6.4 runs beside all three: load, lost data sources and links, bad input data, scaling, operator fallback.
-:::
-
 ::: {.notes}
 The proposal: each pilot follows a structured evaluation protocol. Proposed by KTH: each task leader writes it, KTH checks it against D3.2.
 Likely question: who recruits the users? Not stated in the proposal. It says usability tests involve different ages, backgrounds and genders, and usability data is sex-disaggregated.
 :::
 
-## From KPI to evidence
+## From KPI definition to final reports
 
 ::: {.flow}
 ::: {.node}
@@ -323,10 +306,10 @@ Likely question: who recruits the users? Not stated in the proposal. It says usa
 One data sheet per pilot, prefilled from D3.2. This is how WP3 and WP6 connect.
 :::
 
-## Ready before M30
+## Ready by M30
 
 ::: {.lead}
-Proposed by KTH, to agree.
+Suggested approach, tbd.
 :::
 
 | What | Owner | When |
@@ -334,15 +317,15 @@ Proposed by KTH, to agree.
 | Baselines measured before the AI is used | Pilot hosts | From M16 |
 | Data access agreed for each pilot | Pilot hosts | Before M22 |
 | Ethics and consent documents | Pilot hosts, KTH | M18 to M22 |
-| A named pilot coordinator | Each pilot host | Now |
-| Test harness for robustness tests | KTH, UNICA, IMT | M26 |
+| A named pilot coordinator | Each pilot host | next week (mid Dec)|
+| Robustness tests | KTH, UNICA, IMT | M26 |
 
 ::: {.notes}
-Key sentence: if we do this early, the four months after the beta go to measuring, not to preparing.
+Key sentence: if we do this early, the four months after the beta version go to measuring, not to preparing.
 Dates are proposals. Baselines matter most: without them we cannot show an improvement.
 :::
 
-## What WP6 needs from other WPs
+## From other WPs to WP6
 
 ::: {.lead}
 Agree these inputs with other WPs at 11:25.
@@ -350,9 +333,9 @@ Agree these inputs with other WPs at 11:25.
 
 | From | What | When |
 |:---|:-------------------------------|:-----|
-| WP3 | KPI scorecard, Trust-Scores and evaluation method (D3.2) | M09 |
+| WP3 | KPIs and evaluation method (D3.2) | M09 |
 | WP4 | Trust metrics and guardrail logic (D4.3) | M22 |
-| WP5 | Alpha for the dry run, then the beta with all three toolboxes and the audit logger | M24, M30 |
+| WP5 | Beta platform with all three toolboxes and the audit logger | M24, M30 |
 | WP5 | A fix cycle during the pilots, with a cut-off date for fixes (our request) | M30 to M34 |
 | WP1 and WP2 | Data management plan (D1.2), reporting dates (M12, M24, M36) | M06 |
 
@@ -369,11 +352,11 @@ Proposed actions and dates, to agree in the room.
 
 | What | Who | By |
 |:-----------------------|:----------------|:-----|
-| A named pilot coordinator per country | AIT, UNICA, KTH with EIN, TRI with IMT | 4 weeks |
-| The French pilots: environment, data, participants | TRI, IMT | M06 |
+| A named pilot coordinator per country | AIT, UNICA, KTH with EIN | Jan 2027 |
+| TRI support to the Swedish EDCR pilot: scope and contributions | TRI, KTH, EIN | M06 |
 | Austrian communities and datasets for ECP and ESLA | AIT | M06 |
 | Baselines that exist today: planning, DSO connection study, service development | AIT, UNICA, EIN | M06 |
-| Ethics and data protection rules in your country | Pilot hosts | M06 |
+| Data protection rules in respective country | Pilot hosts | M06 |
 
 ::: {.notes}
 Nothing here is urgent for the pilots themselves. It decides whether the plan for M16 is realistic.
@@ -383,7 +366,7 @@ Write the answers into the shared asks table during the discussion, phrased as a
 ## Discussion {.dark background-color="#000061"}
 
 ::: {.qlist}
-What will the French EDCR and ESLA pilots test?
+How does TRI support the Swedish EDCR pilot?
 
 Which Austrian communities and datasets do we use?
 
@@ -398,9 +381,9 @@ What do you need from WP6, and by when?
 |:--|--:|:--|:--|
 | EIN | 12.0 | T6.2 | Swedish pilot host: stakeholder and operational context in Hammarby Sjöstad |
 | KTH | 10.0 | T6.1, T6.2 (leads), T6.3, T6.4 (leads) | Leads WP6, validation framework, KPI assessment |
-| IMT | 10.0 | T6.2, T6.3, T6.4 | EDCR and ESLA (SE, FR, AT), robustness |
+| IMT | 10.0 | T6.2, T6.3, T6.4 | EDCR (SE) and ESLA (AT), robustness |
 | AIT | 7.6 | T6.1, T6.3 (leads) | ECP and ESLA in Austria |
-| TRI | 5.0 | T6.2, T6.3 | EDCR and ESLA (SE, FR, AT) |
+| TRI | 5.0 | T6.2, T6.3 | Supports the Swedish EDCR pilot; ESLA (AT) |
 | UNICA | 3.0 | T6.1 (leads), T6.4 | ECP in Italy, robustness |
 | FLOSS | 3.0 | T6.1 | ECP validation |
 | ProptechOS (IDUN) | 2.5 | T6.2 | Building data integration and platform support for the Swedish pilot |
@@ -450,7 +433,7 @@ Meetings: monthly WP6 call from M16, fortnightly from M26, the pilot readiness m
 | Platform does not scale | Simulated load tests in T6.4, modular microservices | Proposal, Table 3e |
 | Regulation changes | Monitoring in T2.2, reconfigurable regulatory guardrails | Proposal, Table 3e |
 | Explanations too technical | Trust-Score tracking in WP6, iterative UI testing in WP5 | Proposal, Table 3e |
-| The beta arrives late and shortens the pilot period | Alpha demos at M24, dry run at M26, protocols and tooling ready before M30 | Added by KTH |
+| The beta arrives late and shortens the pilot period | First version demos at M24, dry run at M26, protocols and tooling ready before M30 | Added by KTH |
 | Operators have little time for shadow-mode sessions | Agree a schedule with EIN and the DSO early, replay historical events, short sessions | Added by KTH |
 | No baselines, so no improvement can be shown | Measure baselines from M16 | Added by KTH |
-| Ethics and privacy approvals take long | Prepare protocols at M18 to M22, check national requirements | Added by KTH |
+| Ethical and privacy approvals take long | Prepare protocols at M18 to M22, check national requirements | Added by KTH |

@@ -3,6 +3,7 @@
 # Usage
 # bash ./scripts/compile.sh
 # bash ./scripts/compile.sh && bash ./scripts/onedrive.sh
+# bash ./scripts/onedrive.sh
 
 CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 DEST="_site/site/slides"

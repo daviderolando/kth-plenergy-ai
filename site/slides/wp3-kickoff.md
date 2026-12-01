@@ -66,4 +66,6 @@ Add further notes below; use `- [ ]` for new requests.
 
 Add further notes below; use `- [ ]` for new requests.
 
-- [ ]
+- [x] "the way we measure success," => "KPIs,
+- [x] "The blueprint settles" => "The blueprint defines"
+- [x] "KPI (shown in the overview)" => "KPI"

@@ -43,11 +43,11 @@ WP3 sets out what the assistant should do.
 ::::: {.content-hidden when-format="pptx"}
 ::: {.flow .ovw}
 ::: {.node}
-<b>Pilots</b>Three use cases, tested in four pilots in Austria, Italy, Sweden and France.
+<b>Pilots</b>Three use cases, tested in pilots in Austria, Italy and Sweden.
 :::
 <div class="arrow"></div>
 ::: {.node .hot}
-<b>WP3</b>Writes down the requirements, the way we measure success, and the architecture.
+<b>WP3</b>Writes down the requirements, KPIs, and the architecture.
 :::
 <div class="arrow"></div>
 ::: {.node}
@@ -69,7 +69,7 @@ WP3 sets out what the assistant should do.
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-- **Pilots:** three use cases, tested in four pilots in Austria, Italy, Sweden and France.
+- **Pilots:** three use cases, tested in pilots in Austria, Italy and Sweden.
 - **WP3:** writes down the requirements, the way we measure success, and the architecture.
 - **To other WPs:** a shared basis for WP4 (methods), WP5 (platform and toolboxes) and WP6 (validation).
 - M01 to M09, 8 partners, 37.6 person-months. KTH leads WP3, AIT leads T3.3.
@@ -91,7 +91,7 @@ First operative work package. WP3 follows the project management and use case wo
 | UNICA (University of Cagliari) | 3.0 | T3.1, T3.2, T3.3 | Federated semantics, ontology engineering |
 | IDUN (Idun Real Estate Solutions, now ProptechOS AB) | 3.0 | T3.1, T3.2, T3.3 | Building data integration, platform interoperability |
 | FLOSS (Flosslab s.r.l.) | 2.0 | T3.3 | Software architecture, agent engine |
-| TRI (Trialog) | 1.0 | T3.1, T3.3 | EU AI Act compliance, interoperability standards |
+| TRI (Trialog) | 1.0 | T3.1, T3.3 | EU AI Act compliance, interoperability standards, support to the Swedish EDCR |
 
 ::: {.notes}
 Sources: staff effort table (Table 3f), task partner lists in the WP3 description and partner roles (section 3.2) of the international proposal. EIN and ProptechOS roles in WP3 also come from the Swedish proposal.
@@ -145,7 +145,7 @@ Timing for the whole session (45 minutes, 16:45 to 17:30): about 25 minutes of s
 WP4 and WP5 present tomorrow (09:10 and 09:50), and the cross-WP alignment is at 11:25. This slide is the first piece of that discussion.
 :::
 
-## Three tasks, final versions at M09
+## WP3 tasks
 
 ::::: {.content-hidden when-format="pptx"}
 ::: {.cols}
@@ -283,19 +283,11 @@ In T3.1 the proposal performs the semantic mapping with extensions of IEC CIM an
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-From the proposal: kickoff (M01), WS1 co-creation (M03), WP4 starts (M06), MS3 with D3.1 to D3.3 (M09). Proposed by KTH: the phases inside each task and drafts shared with WP4 at M05.
-
 | Task | M01 to M03 | M03 to M07 | M07 to M09 |
 |:--|:--|:--|:--|
 | T3.1 | Co-design | Data inventory, scoping, drafts | Consolidation |
 | T3.2 | KPI long list | Baselines, draft scorecard | Final scorecard |
 | T3.3 | Principles | Architecture, security, oversight | Interfaces, review |
-:::::
-
-::::: {.content-hidden when-format="pptx"}
-::: {.callout}
-From the proposal: kickoff M01, WS1 M03, WP4 start M06, MS3 at M09. Proposed by KTH: phases inside each task, drafts at M05.
-:::
 :::::
 
 ::: {.notes}
@@ -357,28 +349,28 @@ Based on the project use cases.
 
 Planning dialogue for non-experts: PV, storage, community scope, viability.
 
-The blueprint settles:
+The blueprint defines:
 
 - which public and community data feed it
 - which national rules apply, and how they are encoded
 :::
 ::: {.col .edcr}
-<span class="tag">EDCR, Sweden and France</span>
+<span class="tag">EDCR, Sweden</span>
 
 Operator decision support, in shadow mode.
 
-The blueprint settles:
+The blueprint defines:
 
 - which events it covers
 - which DSO-informed grid constraints apply
 - what the operator sees and can override
 :::
 ::: {.col .esla}
-<span class="tag">ESLA, Austria and France</span>
+<span class="tag">ESLA, Austria</span>
 
 Automated lifecycle of an energy service.
 
-The blueprint settles:
+The blueprint defines:
 
 - the reference service to automate
 - which steps run without a human
@@ -387,22 +379,23 @@ The blueprint settles:
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-| Use case | Countries | What the blueprint settles |
+| Use case | Countries | What The blueprint defines |
 |:--|:--|:--|
 | ECP | Austria, Italy | Planning dialogue for non-experts: PV, storage, community scope, viability. Which public and community data feed it, which national rules apply and how they are encoded |
-| EDCR | Sweden, France | Operator decision support in shadow mode. Which events it covers, which DSO-informed grid constraints apply, what the operator sees and can override |
-| ESLA | Austria, France | Automated lifecycle of an energy service. The reference service to automate, and which steps run without a human |
+| EDCR | Sweden | Operator decision support in shadow mode. Which events it covers, which DSO-informed grid constraints apply, what the operator sees and can override |
+| ESLA | Austria | Automated lifecycle of an energy service. The reference service to automate, and which steps run without a human |
 :::::
 
 ::: {.notes}
 Proposed by KTH: each pilot host writes the first draft of its own blueprint from a common template, and KTH consolidates.
-Likely question: what does the French side need to provide? The proposal describes the Swedish EDCR in most detail, so France needs the most clarifying.
+There is no pilot in France. TRI (Trialog, France) supports the Swedish EDCR pilot.
+Ask TRI for the guidelines on how to define a blueprint (via Leo).
 :::
 
 ## T3.2: from targets to baselines
 
 ::: {.lead}
-Deliverable D3.2 makes each KPI (shown in the overview) measurable.
+Deliverable D3.2 makes each KPI measurable.
 :::
 
 | Objective | Target (proposal) | To define in D3.2 (proposed) |
@@ -457,7 +450,6 @@ Likely question: who sets the baseline? Not stated in the proposal. Proposal by 
 :::::
 
 ::::: {.content-visible when-format="pptx"}
-Still open: where connectors run, identity between agents, what may leave a site, sizing.
 
 | Layer | Contents |
 |:--|:--|
@@ -467,12 +459,6 @@ Still open: where connectors run, identity between agents, what may leave a site
 | Explainability and trust | Explanations, regulatory guardrails, human feedback |
 | Physical guardrail | Power-flow check of every control recommendation, target under 100 ms |
 | Audit and security | Traceability, manual override, role-based access |
-:::::
-
-::::: {.content-hidden when-format="pptx"}
-::: {.callout}
-Still open: where connectors run, identity between agents, what may leave a site, sizing.
-:::
 :::::
 
 ::: {.notes}
@@ -499,7 +485,7 @@ This table moves into the cross-WP alignment tomorrow: who needs what from whom,
 Likely question: can WP5 start earlier on the connectors? Yes, if we agree the M05 interface list.
 :::
 
-## How we review
+## Review process
 
 ::: {.lead}
 WP1 covers project-wide decisions (General Assembly, technical boards).
@@ -527,9 +513,9 @@ WP1 covers project-wide decisions (General Assembly, technical boards).
 3. **MS3, M09.** D3.1 to D3.3 submitted, specs and KPIs signed off.
 :::::
 
-- The proposal plans open peer review of key deliverables by external CETP experts.
-- To agree: who signs off at M09, and how changes are handled after M09.
-- Proposed by KTH: every requirement gets an ID in one register.
+- The proposal plans open peer review of key deliverables by external CETP experts (MSAB).
+- To agree: how changes are handled after M09.
+- Suggestion: every requirement gets an identifier.
 
 ::: {.notes}
 Sources: T1.1 (General Assembly, technical boards, MSAB), T3.2 (MSAB review), milestone MS3, open science section 1.3.3 (open peer review).
@@ -544,11 +530,11 @@ Proposed actions and dates, to agree in the room.
 
 | What | Who | By |
 |:-----------------------|:----------------|:-----|
-| A named WP3 contact and hours for M01 to M09 | Every partner | This week |
+| A named WP3 contact and hours for M01 to M09 | Every partner | next week |
 | Stakeholders for your pilot | Pilot hosts | M02 |
 | First data inventory: sources, owners, access conditions | Pilot hosts, ProptechOS | M03 |
 | Names for the Multi-stakeholder Advisory Board | KTH, IMT | Before WS1 |
-| Date and place for WS1 (M03, January 2027) | KTH, pilot hosts | 4 weeks |
+| Date and place for WS1 (M03, January 2027) | KTH, pilot hosts | 6 weeks |
 
 ::: {.notes}
 Dates are proposals and need agreeing in the room. Write the answers into the shared asks table during the discussion, phrased as action items for the 11:45 wrap-up tomorrow.
